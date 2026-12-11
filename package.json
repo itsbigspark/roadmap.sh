@@ -43,7 +43,7 @@
   "devDependencies": {
     "babel-plugin-styled-components": "^1.10.7",
     "gh-pages": "^2.2.0",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "jest": "^25.2.3",
     "serve": "^11.3.0"
   }
